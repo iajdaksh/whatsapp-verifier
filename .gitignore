@@ -1,0 +1,8 @@
+.env
+/data/
+/node_modules/
+/.wwebjs_cache/
+/*.tgz
+.env.local
+.env*
+!/.env.example
