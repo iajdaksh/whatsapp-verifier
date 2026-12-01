@@ -3,26 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>WhatsApp Number Verification</title>
+  <title>Continue with WhatsApp</title>
   <link rel="stylesheet" href="/style.css">
   <script src="/app.js" defer></script>
 </head>
 <body>
   <main class="card">
     <span class="icon" aria-hidden="true">&#x2713;</span>
-    <h1>Verify your WhatsApp number</h1>
-    <p>Open WhatsApp and tap Send on the prefilled message from the number you enter below.</p>
-    <form id="verification-form">
-      <label for="phone">WhatsApp number</label>
-      <input id="phone" type="tel" name="phone" autocomplete="tel" placeholder="+91 98765 43210" aria-describedby="phone-help" required maxlength="32">
-      <small id="phone-help">Include your country code.</small>
-      <button type="submit" disabled>Verify on WhatsApp</button>
-    </form>
+    <h1>Continue with WhatsApp</h1>
+    <p id="intro">Start a secure verification, then press Send on the exact prefilled message in WhatsApp.</p>
+    <p id="warning" class="warning">Never send a verification message unless you started it on this trusted site.</p>
+    <button id="continue" type="button" disabled>Continue with WhatsApp</button>
     <section class="result" aria-label="Verification status" hidden>
       <p id="status" role="status"></p>
       <p id="countdown" aria-live="off" hidden></p>
-      <a id="reopen" target="_blank" rel="noopener noreferrer" hidden>Open WhatsApp</a>
-      <button id="reset" class="secondary" type="button" hidden></button>
     </section>
     <noscript>Enable JavaScript to verify your number.</noscript>
   </main>

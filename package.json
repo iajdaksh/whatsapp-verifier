@@ -1,7 +1,7 @@
 {
   "name": "whatsapp-verifier",
-  "version": "0.1.0",
-  "description": "Verify WhatsApp numbers with one-time codes and a linked WhatsApp Web session",
+  "version": "1.0.0",
+  "description": "Phone-number-free WhatsApp authentication with exact-message challenges",
   "license": "MIT",
   "author": "iajdaksh",
   "repository": {
@@ -10,7 +10,7 @@
   },
   "type": "module",
   "exports": "./verifier.js",
-  "files": ["verifier.js", "server.js", "whatsapp-web.js", "webhook.js", "webhook-demo.js", "public/", ".env.example"],
+  "files": ["verifier.js", "server.js", "whatsapp-web.js", "webhook.js", "webhook-demo.js", "migrations/", "public/", ".env.example"],
   "dependencies": {
     "qrcode-terminal": "0.12.0",
     "whatsapp-web.js": "1.34.8"

@@ -9,7 +9,7 @@ async function resolvePhone(client, id) {
 }
 
 export async function processMessage(client, verifier, message, receivedAt = Date.now()) {
-  if (message.fromMe || message.type !== 'chat' || !/^Verify [a-f0-9]{32}$/.test(message.body)) return false;
+  if (message.fromMe || message.type !== 'chat' || typeof message.body !== 'string') return false;
   const phone = await resolvePhone(client, message.from);
   return phone ? verifier.acceptMessage(phone, message.body, receivedAt) : false;
 }

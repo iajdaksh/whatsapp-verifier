@@ -35,11 +35,8 @@ body {
 }
 h1 { margin: 1rem 0 .6rem; font-size: clamp(1.9rem, 6vw, 2.6rem); line-height: 1.08; letter-spacing: -.045em; }
 p { margin: 0; color: #465c51; line-height: 1.6; }
-form { display: grid; margin-top: 1.75rem; gap: .5rem; }
-label { font-weight: 650; }
-input, button { font: inherit; width: 100%; min-height: 3.2rem; border-radius: .75rem; }
-input { padding: .65rem .8rem; border: 1px solid #8a9e92; background: #fff; color: #172b24; }
-small { color: #465c51; font-size: .875rem; }
+.warning { margin-top: .75rem; padding: .75rem; border-radius: .6rem; background: #fff7dd; color: #604b13; font-size: .9rem; }
+button { font: inherit; width: 100%; min-height: 3.2rem; border-radius: .75rem; }
 button { border: 0; margin-top: .7rem; padding: .65rem 1rem; background: #096346; color: white; font-weight: 700; cursor: pointer; }
 button:hover:enabled { background: #074d37; }
 button:disabled { opacity: .58; cursor: default; }

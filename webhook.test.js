@@ -31,10 +31,12 @@ test('queues one opaque signed event and retries the same event after reopening 
   assert.throws(() => parseWebhookTarget('https://example.com/events', secret));
 
   const phone = '+919876543210';
-  const attempt = verifier.start(phone);
-  const code = new URL(attempt.whatsappUrl).searchParams.get('text');
-  assert.equal(verifier.acceptMessage(phone, code), true);
-  assert.equal(verifier.acceptMessage(phone, code), false);
+  const sessionId = Buffer.alloc(32, 7).toString('base64url');
+  const attempt = verifier.createChallenge(Buffer.alloc(32, 9).toString('hex'), {
+    sessionId, ip: '192.0.2.42',
+  });
+  assert.equal(verifier.acceptMessage(phone, attempt.message), true);
+  assert.equal(verifier.acceptMessage(phone, attempt.message), false);
   assert.equal(await deliverWebhook(verifier, target), true);
   assert.equal(await deliverWebhook(verifier, target), false);
   verifier.close();
